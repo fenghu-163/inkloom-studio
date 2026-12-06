@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        width: 318px;
+        margin: 0;
+        padding: 14px;
+        background: #f3eee2;
+        color: #2b2622;
+        font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-size: 12.5px;
+      }
+      .title {
+        font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #2b2622;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .seal {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        border: 1.5px solid #b5432f;
+        border-radius: 50%;
+        color: #b5432f;
+        font-size: 11px;
+        font-weight: 700;
+        transform: rotate(-10deg);
+      }
+      .card {
+        background: #fbf8f1;
+        border: 1px solid #d9cfbb;
+        border-radius: 8px;
+        padding: 10px 11px;
+        margin-bottom: 8px;
+        box-shadow: 2px 3px 0 #e4dac6;
+      }
+      .ok { color: #2f6b4f; font-weight: 600; }
+      .warn { color: #b5432f; font-weight: 600; }
+      .tip { font-size: 11.5px; color: #6b5e4b; line-height: 1.6; }
+      code {
+        background: #e9dfc8;
+        padding: 1px 5px;
+        border-radius: 4px;
+        color: #2b2622;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="title"><span class="seal">墨</span> 墨枢 InkLoom v2.2 轨道 B 桥</div>
+    <div class="card" id="status-box">正在查询本地守护进程状态…</div>
+    <div class="card tip">
+      <strong>满血 Gemini 4 Argon (4a) 轨道已就绪：</strong><br/>
+      1. 轨道 B 默认直连 <code>gemini-4-argon</code>（支持 4c / 4n / 4h 按书切换）；<br/>
+      2. 支持队列自动注入开跑与 Compare 精修一键落盘；若遇 429 限流将零重试切回轨道 A。
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

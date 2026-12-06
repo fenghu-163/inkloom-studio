@@ -1,0 +1,40 @@
+{
+  "version": "2026.11.28",
+  "projectBadgeSelectors": [
+    "button[aria-label*='Project']",
+    "ms-project-selector",
+    "[data-test-id='project-selector']",
+    ".project-switcher-button"
+  ],
+  "systemInstructionSelectors": [
+    "textarea[aria-label*='System instructions']",
+    "ms-system-instructions textarea",
+    "textarea[placeholder*='Optional tone and style']"
+  ],
+  "promptInputSelectors": [
+    "ms-autosize-textarea textarea",
+    "textarea[aria-label*='Type something']",
+    "footer textarea"
+  ],
+  "runButtonSelectors": [
+    "button[aria-label*='Run']",
+    "ms-run-button button"
+  ],
+  "modelTurnContainers": [
+    "ms-chat-turn[data-turn-role='Model']",
+    ".model-prompt-container",
+    "ms-cmark-node"
+  ],
+  "thoughtChunkSelectors": [
+    "ms-thought-chunk",
+    ".thought-panel",
+    "[data-test-id='thought-chunk']"
+  ],
+  "rateLimitOrVerifyIndicators": [
+    "429",
+    "Resource has been exhausted",
+    "Quota exceeded",
+    "FREE_TIER_VERIFICATION_REQUIRED",
+    "/verify-account"
+  ]
+}

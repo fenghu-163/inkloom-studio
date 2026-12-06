@@ -1,0 +1,9 @@
+{
+  "name": "com.inkloom.bridge",
+  "description": "InkLoom Studio v2.2 Native Messaging Bridge for Google AI Studio",
+  "path": "<ABSOLUTE_PATH_TO_INKLOOM_STUDIO>/native_host/host.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ajpmhfblehehjifceckbifiiphlogicn/"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "墨枢 InkLoom v2.2 · AI Studio 零风控协同桥",
+  "version": "2.2.0",
+  "description": "墨枢小说生产线轨道 B 桥接扩展：支持 Compare 精修一键回传、同账号双项目物理防扣费校验与 Temporary Chat 低频补充路由（ISOLATED 世界零原型链篡改）。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxI2o8I4HNyNQ11dCYmnGtUeLnCiQpQDTLEpxJneTeBGntZRbfTGSw8dwZjrCTLUblHxf3K/b3jV9CIgey5dBgvVFfbzO0wKHjK36axiND+XeUsV0UxXNgGzXfmKpvLZNVr/YA+fJNNAPgUOJNDddASVMB5HMUW6BL+TbTOfw2FHtJTyB8QFog1TA07FnP31gM3yAQenWcyxpuF8v4Jn9KDh+WMiwGD9JVkZIZOEiXjtzY9hBUdJ9OLI7tW32dUHGXeeL7r0UmXd5XPn+i1pEiMtNyqJS6toVs+6b+RDNyebtIyu6zS7ohQAS/9B4EiFXgi3E4VEWEyzgcxReu1xAJwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "storage",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://aistudio.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "墨枢 InkLoom 轨道 B 协同状态",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://aistudio.google.com/*"
+      ],
+      "js": [
+        "content_aistudio.js"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "aistudio_selectors.json"
+      ],
+      "matches": [
+        "https://aistudio.google.com/*"
+      ]
+    }
+  ]
+}
