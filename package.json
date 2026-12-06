@@ -1,0 +1,32 @@
+{
+  "name": "inkloom-studio",
+  "version": "2.2.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "InkLoom Studio v2.2 — Multi-book concurrent autonomous long-form novel production pipeline (Singleton Sidecar Daemon + MCP Server + Multi-Agent Orchestrator + Chrome MV3 Native Messaging Bridge)",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "multi-agent",
+    "llm",
+    "ai-writing",
+    "novel-generation",
+    "chrome-extension",
+    "native-messaging",
+    "agentic-workflow"
+  ],
+  "scripts": {
+    "build": "node scripts/build_ui.mjs",
+    "install-bridge": "node native_host/install_native_host.mjs",
+    "test": "node server/self_test.mjs",
+    "start": "node sidecars/daemon/main.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
