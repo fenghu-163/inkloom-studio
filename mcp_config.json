@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "inkloom-studio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs",
+        "--data_dir=${PLUGIN_DATA}",
+        "--workspace_root=${WORKSPACE_ROOT}"
+      ]
+    }
+  }
+}

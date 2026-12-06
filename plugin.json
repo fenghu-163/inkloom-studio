@@ -1,0 +1,12 @@
+{
+  "name": "inkloom-studio",
+  "displayName": "墨枢 InkLoom v2.2 · 多书并发小说生产线",
+  "version": "2.2.0",
+  "description": "多本长篇小说并发近全自动生产线：常驻单例 Sidecar 守护进程、自由多级分支隔离大纲树、Plannotator 零Token局部切片样本工坊、幂等章际二合一制片官、两级红黄牌本地硬门禁与反重力/AI Studio 双轨零账单路由。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开墨枢小说工作台，进入多书并发队列驾驶舱检查书库健康度与待跑队列",
+    "打开墨枢自由大纲树视图，为当前副本分叉新方案并编辑下一章起承转合细纲",
+    "查看当前书目进度、临时状态槽与待审设定提案"
+  ]
+}
