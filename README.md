@@ -10,6 +10,16 @@
 
 ---
 
+## Preview
+
+### Infinite Editorial Canvas (Multi-Book Concurrent Orchestration)
+![InkLoom Studio Infinite Editorial Canvas](./docs/screenshots/infinite-canvas.jpg)
+
+### Multi-Level Lazy Outline AST & Style Slice Workshop
+![InkLoom Studio Outline AST and Style Slice Workshop](./docs/screenshots/outline-ast-workshop.jpg)
+
+---
+
 ## Why InkLoom Studio?
 
 Generating a single 1,000-word story is easy; autonomously sustaining **100+ coherent 4,500-word chapters across multiple books in parallel** without context drift, character resurrection ("eating lore"), stylistic decay, or race conditions is a systems engineering problem.
